@@ -1,159 +1,239 @@
-*~
-*.pdf
-*swp
-*pyc
-*.no
-*grive
-*tags
-*zwc
+# ============================================================================
+# Git Ignore Configuration for config_manager
+# ============================================================================
+# This file specifies intentionally untracked files to exclude from version control
+# Organized by category for better maintainability
 
-xdg_config/bin/YoutubeMusic.AppImage
-xdg_config/bin/Zulip.AppImage
-xdg_config/bin/tree-sitter-cli
+# ============================================================================
+# Editor & IDE Temporary Files
+# ============================================================================
+*~                    # Backup files (Emacs, vi, etc.)
+*.swp                 # Vim swap files
+*.swo                 # Vim swap files (alternative)
+*.pyc                 # Python compiled bytecode
+*tags                 # ctags/gtags files
 
+# ============================================================================
+# System & Generated Files
+# ============================================================================
+*.pdf                 # PDF files
+*.no                  # Custom extension
+*grive                # Google Drive sync files
+*zwc                  # Shell compilation cache
+*zcompdump*           # Zsh completion dump files
+*monitors.xml         # Monitor configuration
+*zoomus*              # Zoom files
+
+# ============================================================================
+# Neovim / Vim Configuration
+# ============================================================================
 nvim/.netrwhist
 xdg_config/nvim/.netrwhist
 xdg_config/vim_plug/*
 
-xdg_config/Qt/*
-xdg_config/QtProject/*
-xdg_config/pulse/*
-
+# ============================================================================
+# Shell Configuration (Zsh)
+# ============================================================================
 xdg_config/zsh/.zcompdump
 xdg_config/zsh/history
+xdg_config/zsh/custom/themes/*
+xdg_config/zsh/custom/plugins/*
+zsh/history
+zsh/.zcompdump*
+zsh/.zcompcache/*
 
+# ============================================================================
+# Oh My Zsh & Related
+# ============================================================================
+xdg_config/oh-my-zsh/*
+xdg_config/oh-my-zsh/
+
+# ============================================================================
+# Configuration Cache & Store Directories
+# ============================================================================
 configstore/*
 xdg_config/configstore/*
 xdg_config/dconf/*
-xdg_config/google-chrome-unstable/*
-xdg_config/mimeapps.list
+xdg_config/.mypy_cache/*
+xdg_config/.mono/*
+
+# ============================================================================
+# Desktop Environment & System Configuration
+# ============================================================================
+xdg_config/Qt/*
+xdg_config/QtProject/*
+xdg_config/QtProject.conf
+xdg_config/pulse/*
 xdg_config/evolution/
 xdg_config/gnome-initial-setup-done
+xdg_config/gtk-2.0/*
 xdg_config/gtk-3.0/
 xdg_config/ibus/
 xdg_config/nautilus/
 xdg_config/user-dirs.dirs
 xdg_config/user-dirs.locale
-xdg_config/yelp/
-xdg_config/enchant/
-xdg_config/gedit/
+xdg_config/mimeapps.list
+
+# ============================================================================
+# Browser & Web Application Data
+# ============================================================================
+xdg_config/google-chrome/*
+xdg_config/google-chrome-unstable/*
 xdg_config/BraveSoftware/
-xdg_config/Gitter/
-xdg_config/Jackbox Games/
-xdg_config/Microsoft/
-xdg_config/obs-studio/
+xdg_config/google-musicmanager/*
 
-
-xdg_config/QtProject.conf
-xdg_config/Hyper/*
-xdg_config/Electron/*
-xdg_config/Slack/*
-xdg_config/Unknown*
+# ============================================================================
+# Application Caches & Runtime Data
+# ============================================================================
 xdg_config/coc/*
 xdg_config/pgcli/*
 xdg_config/totem/*
 xdg_config/veonim/*
-xdg_config/google-chrome/*
-xdg_config/Pinta/
-xdg_config/Tandem/
-xdg_config/deluge/
-xdg_config/evince/
+xdg_config/eog/*
+xdg_config/gedit/*
+xdg_config/yelp/
+xdg_config/enchant/
 xdg_config/htop/
-xdg_config/kitty/
+xdg_config/evince/
+xdg_config/deluge/
 xdg_config/transmission/
 xdg_config/vlc/
 
-xdg_config/.mono/*
-xdg_config/Mumble/*
-xdg_config/NzbDrone/*
-xdg_config/Station/*
-xdg_config/Trolltech.conf*
-xdg_config/autostart/*
-xdg_config/cef_user_data/*
-xdg_config/gtk-2.0/*
-xdg_config/mono.addins/*
-xdg_config/unity3d/*
-xdg_config/libreoffice/
-xdg_config/menus/
-
-xdg_config/oh-my-zsh/*
-xdg_config/zsh/custom/themes/*
-xdg_config/zsh/custom/plugins/*
-
-
-*zcompdump*
-*monitors.xml
-*zoomus*
-
-
-zsh/history
-zsh/.zcompdump*
-zsh/.zcompcache/*
-
-
-xdg_config/.mypy_cache/*
-xdg_config/Mendeley Ltd./*
-xdg_config/MonoGame/*
-xdg_config/discord/*
-xdg_config/eog/*
-xdg_config/gh/*
-xdg_config/google-musicmanager/*
-xdg_config/teams/*
-xdg_config/yarn/*
-
-
-xdg_config/GIMP/
-xdg_config/alacritty/
-xdg_config/asciinema/
-xdg_config/calibre/
-xdg_config/com.github.xournalpp.xournalpp/
-xdg_config/font-manager/
-xdg_config/neofetch/
-xdg_config/nvm/
-xdg_config/oh-my-zsh/
-xdg_config/qmk/
-xdg_config/Jackett/
+# ============================================================================
+# Development Tools & Editors
+# ============================================================================
 xdg_config/JetBrains/
-xdg_config/Zulip/
 xdg_config/gcloud/
-xdg_config/jesseduffield/
+xdg_config/gh/*
 xdg_config/nix/
-xdg_config/qBittorrent/
-xdg_config/youtube-music-desktop-app/
-xdg_config/Dharkael/
-xdg_config/godot/
-xdg_config/gscan2pdfrc
-xdg_config/monero-project/
-
-xdg_config/caddy/
-xdg_config/noyau.json
+xdg_config/qmk/
+xdg_config/jesseduffield/
 xdg_config/dlv/
 xdg_config/kernel.org/
+xdg_config/nvm/
 
-xdg_config/Chia Blockchain/
-xdg_config/Epic/
-xdg_config/MonoDevelop/
-xdg_config/NuGet/
-xdg_config/Radarr/
-xdg_config/Signal/
-xdg_config/Unity Hub/
-xdg_config/UnityHub/
-xdg_config/aseprite/
-xdg_config/bin/neuron
+# ============================================================================
+# Terminal & Shell Emulators
+# ============================================================================
+xdg_config/kitty/
+xdg_config/alacritty/
+xdg_config/Hyper/*
+xdg_config/Electron/*
 xdg_config/compiz-1/
+
+# ============================================================================
+# Communication & Collaboration Tools
+# ============================================================================
+xdg_config/Slack/*
+xdg_config/Gitter/
+xdg_config/teams/*
+xdg_config/Zulip/
+xdg_config/discord/*
+xdg_config/tox.ini/
+
+# ============================================================================
+# Media & Creative Tools
+# ============================================================================
+xdg_config/GIMP/
+xdg_config/aseprite/
+xdg_config/calibre/
+xdg_config/com.github.xournalpp.xournalpp/
+xdg_config/Pinta/
+xdg_config/Tandem/
+
+# ============================================================================
+# Multimedia & Entertainment
+# ============================================================================
+xdg_config/obs-studio/
+xdg_config/Jackbox Games/
+xdg_config/godot/
+
+# ============================================================================
+# Cloud & Backup Services
+# ============================================================================
+xdg_config/Mendeley Ltd./*
+xdg_config/monero-project/
+xdg_config/Chia Blockchain/
+
+# ============================================================================
+# Windows/Cross-Platform Applications
+# ============================================================================
+xdg_config/Microsoft/
+xdg_config/Epic/
+xdg_config/UnityHub/
+xdg_config/Unity Hub/
+
+# ============================================================================
+# Server & Utility Applications
+# ============================================================================
+xdg_config/Jackett/
+xdg_config/Radarr/
+xdg_config/NzbDrone/*
+xdg_config/qBittorrent/
 xdg_config/filezilla/
+xdg_config/Mumble/*
+xdg_config/caddy/
+xdg_config/lbry/
+
+# ============================================================================
+# Framework & Language Runtime Caches
+# ============================================================================
+xdg_config/yarn/*
+xdg_config/mono.addins/*
+xdg_config/MonoDevelop/
+xdg_config/MonoGame/*
+xdg_config/libaccounts-glib/
+xdg_config/Trolltech.conf*
+
+# ============================================================================
+# GUI Framework & Theming
+# ============================================================================
+xdg_config/autostart/*
+xdg_config/menus/
+xdg_config/cef_user_data/*
+xdg_config/font-manager/
+xdg_config/neofetch/
+
+# ============================================================================
+# Game Development & Modeling Tools
+# ============================================================================
+xdg_config/NuGet/
+xdg_config/aseprite/
+xdg_config/mapeditor.org/
+
+# ============================================================================
+# Miscellaneous Application Data
+# ============================================================================
+xdg_config/asciinema/
+xdg_config/rncbc.org/
+xdg_config/stetic/
+xdg_config/station/*
 xdg_config/ftb-app/
 xdg_config/jack/
 xdg_config/kdeconnect/
 xdg_config/kdeglobals
 xdg_config/kdenliverc
-xdg_config/lbry/
-xdg_config/libaccounts-glib/
-xdg_config/mapeditor.org/
+xdg_config/libreoffice/
+xdg_config/youtube-music-desktop-app/
+xdg_config/Dharkael/
+xdg_config/Unknown*
+
+# ============================================================================
+# Binary Applications & Resources
+# ============================================================================
+xdg_config/bin/YoutubeMusic.AppImage
+xdg_config/bin/Zulip.AppImage
+xdg_config/bin/tree-sitter-cli
+xdg_config/bin/neuron
+
+# ============================================================================
+# Configuration Files
+# ============================================================================
+xdg_config/noyau.json
+xdg_config/gscan2pdfrc
 xdg_config/packer
-xdg_config/rncbc.org/
 xdg_config/settings
-xdg_config/stetic/
 xdg_config/tool_state
 xdg_config/xbuild/
-
+iterm2/
+karabiner/automatic_backups/
